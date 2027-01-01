@@ -1,10 +1,10 @@
 # SKC17646 *De Novo* Binder Design Pilot (In Silico Proof-of-Concept)
 
-[![DOI](https://zenodo.org/badge/DOI/YOUR_DOI_HERE.svg)](https://doi.org/YOUR_DOI_HERE)
+[![DOI](https://zenodo.org/badge/DOI/DOI_HERE.svg)](https://doi.org/_DOI_HERE)
 
 A reproducible computational proof-of-concept pipeline designing and filtering *de novo* miniprotein binders (60–80 aa) against the *Pseudomonas putida* transcriptional regulator **SKC17646** using **RFdiffusion**, **ProteinMPNN**, and **ColabFold (AlphaFold2)**.
 
-> **Scope & Honesty Note:** This repository is a rapid, 5-day *in silico* proof-of-concept demonstrating end-to-end protein design workflow engineering and quantitative self-consistency filtering. All designs are computational predictions pending experimental validation (e.g., expression, folding, and binding assays).
+> **Scope & Honesty Note:** This repository is a rapid, *in silico* proof-of-concept demonstrating end-to-end protein design workflow engineering and quantitative self-consistency filtering. All designs are computational predictions pending experimental validation (e.g., expression, folding, and binding assays).
 
 ## Pipeline Overview
 1. **Target Preparation:** Cropped SKC17646 structural model targeting hotspot residues `[Chain X: res1, res2, res3]`.
